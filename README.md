@@ -19,9 +19,9 @@ Jupyter Notebooks: All code and experiments are documented in interactive notebo
 | Mohan Dev Roy | Data Lead & Classical ML | `Mohan-Dev-Roy` | Model 1: YOLO11-cls|✅
 Model 2: ResNet50 ✅ 
 Model 3:DenseNet121 ✅
-| **Samiun Mahmud** | **Baseline CNN & Edge Vision** | **`Samiun-Mahmud`** | **Model 3: Custom CNN (Scratch Baseline)** ✅ |
-| Sudarshan Ghosh | 
-| Susmit Talukder |
+| **Samiun Mahmud** | **Baseline CNN & Edge Vision** | **`Samiun-Mahmud`** | **Model 1: Custom CNN (Scratch Baseline)** ✅ |
+| Sudarshan Ghosh | Model 1-SVM
+| Susmit Talukder | Model 1- MobileNet V2
 
 
 Methodology
